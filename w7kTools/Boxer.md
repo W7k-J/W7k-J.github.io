@@ -4,63 +4,59 @@ title: Boxer
 permalink: /tools/boxer/
 ---
 
-![MainTab](/images/Tools/Boxer/Boxer_MainPage.jpg)
+Boxer for Autodesk Revit helps you move between 2D and 3D views, crop a 3D view around the part of the model you're working on, and save that section box for later. The Boxer panel sits on the **W7k Tools** ribbon.
 
-## Short Description
+- [Get Boxer on Autodesk Marketplace](https://marketplace.autodesk.com/apps/20663fcb-baca-4799-a4b2-d822ca0b13a9)
+- [Read the Boxer 1.3 release post](/Boxer13/)
 
-Boxer for Revit is your best friend while working with section boxes. It offers full control over them, ability to save them to memory and allows you to effortlessly switch between 2D to 3D.  
+## What's new in Boxer 1.3
 
-## About Boxer
+**Level to Section Box** sets the vertical limits of a 3D section box from one or more Revit levels, with reusable top and bottom offsets. Find it under **Various** in the compact Boxer panel, which groups **Section Boxer**, **Scope Boxer**, **Various**, and **Free** into two stacks.
 
-Boxer for Revit is an innovative add-in designed to streamline your workflow with section boxes.  
-Boxer introduces a new way of working with Revit, allowing you to effortlessly switch between 2D and 3D views (with just a few clicks – think “BX” on steroids), making your design experience more flexible and intuitive.  
-This tool provides users with comprehensive control over section boxes, enabling easy creation directly from views. With Boxer, you can save section boxes in memory for quick access and convert 2D views into 3D views. This functionality not only enhances your design process but also significantly improves efficiency and productivity.  
-Additionally, Boxer allows you to move, mirror, align, and rotate section boxes, giving you even greater control over your design elements.
-Whether you're working on complex projects or simple designs, Boxer ensures you have the tools you need to manage section boxes effectively and intuitively.  
+Boxer 1.3 supports Autodesk Revit 2020–2027. If you already subscribe to another W7k tool, download the trial and email [apps@w7k.pl](mailto:apps@w7k.pl) with your Marketplace login email to have Boxer added to your account.
 
+## Commands
 
-## Who should use this tool?
+**Section Boxer**
 
-Everyone!  
+- ![](/images/Tools/Boxer/Icons/SectionBoxByRect.png) [1.1. Section Box by Rectangle](#section-box-by-rectangle)
+- ![](/images/Tools/Boxer/Icons/SectionBoxBy2Points.png) [1.2. Section Box by 2 points - Precise](#section-box-by-2-points-precise)
+- ![](/images/Tools/Boxer/Icons/SectionBoxFaceTo2d.png) [1.3. Section Box's Face to 2d View](#section-boxs-face-to-2d-view)
+- ![](/images/Tools/Boxer/Icons/Remake2dViewAs3dView.png) [1.4. 2d View to 3d](#2d-view-to-3d)
+- ![](/images/Tools/Boxer/Icons/Toggle.png) [1.5. Toggle a Section Box On/Off](#toggle-a-section-box-onoff)
+- [Upgraded BX](#upgraded-bx)
+- [Edit Section Box With Context](#edit-section-box-with-context)
 
-The tool is free for anyone who already has a subscription to any of my other tools. Just download the trial and start using it. Meanwhile, send me an email at apps@w7k.pl with your login email, and I will assign you one!  
+**Scope Boxer**
 
-[Link to the Autodesk App Store](https://apps.autodesk.com/RVT/en/Detail/Index?id=7992073470185484796&appLang=en&os=Win64)
+- [Scopebox Menu](#scope-boxer)
 
-## Scripts
+**Various**
 
-### ![Section boxer](/images/Tools/Boxer/Icons/SectionBoxer.png) [Section boxer](/Boxer.md/#section-boxer)  
-  
-![Section Box by Rectangle](/images/Tools/Boxer/Icons/SectionBoxByRect.png) [1.1. Section Box by Rectangle](/Boxer.md/#section-box-by-rectangle)  
-![Section Box by 2 points - Precise](/images/Tools/Boxer/Icons/SectionBoxBy2Points.png) [1.2. Section Box by 2 points - Precise](/Boxer.md/#section-box-by-2-points-precise)  
-![Section Box's Face to 2d View](/images/Tools/Boxer/Icons/SectionBoxFaceTo2d.png) [1.3. Section Box's Face to 2d View](/Boxer.md/#section-boxs-face-to-2d-view)  
-![2d View to 3d](/images/Tools/Boxer/Icons/Remake2dViewAs3dView.png) [1.4. 2d View to 3d](/Boxer.md/#2d-view-to-3d)  
-![Toggle a Section Box On/Off](/images/Tools/Boxer/Icons/Toggle.png) [1.5. Toggle a Section Box On/Off](/Boxer.md/#toggle-a-section-box-onoff)  
+- ![](/images/Tools/Boxer/Icons/SectionBoxAlignToPoint.png) [2.1. Section Box - Move Corner to Point (in XY)](#section-box-move-corner-to-point)
+- ![](/images/Tools/Boxer/Icons/Levels.png) [2.2. Section Box - Set Levels](#section-box-set-levels)
+- [Level to Section Box](#level-to-section-box)
+- ![](/images/Tools/Boxer/Icons/SectionBoxSetSize.png) [2.3. Section Box - Set Size](#section-box-set-size)
+- [Section Box - Rotate](#section-box-rotate)
+- ![](/images/Tools/Boxer/Icons/SectionBoxResetRotation.png) [2.4. Section Box - Reset Rotation](#section-box-reset-rotation)
+- ![](/images/Tools/Boxer/Icons/SectionBoxRotateToLine.png) [2.5. Section Box - Rotate to Line](#section-box-rotate-to-line)
+- ![](/images/Tools/Boxer/Icons/SectionBoxAlignToLineW.png) [2.6. Section Box - Align To Line (W)](#section-box-align-to-linew)
+- ![](/images/Tools/Boxer/Icons/SectionBoxAlignToLineL.png) [2.7. Section Box - Align To Line (L)](#section-box-align-to-linel)
+- ![](/images/Tools/Boxer/Icons/SectionBoxMirror.png) [2.8. Section Box - Mirror](#section-mirror)
+- ![](/images/Tools/Boxer/Icons/SectionBoxSaveToMemory.png) [2.9. Section Box - Memory](#section-memory)
+- ![](/images/Tools/Boxer/Icons/SectionBoxReset.png) [2.10. Section Box - Reset Transformation](#section-reset-transformation)
 
-  
-### ![Various](/images/Tools/Boxer/Icons/Various.png) [Various](/Boxer.md/#various)  
-  
-![Section Box - Move Corner to Point (in XY)](/images/Tools/Boxer/Icons/SectionBoxAlignToPoint.png) [2.1. Section Box - Move Corner to Point (in XY)](/Boxer.md/#section-box-move-corner-to-point)  
-![Section Box - Set Levels](/images/Tools/Boxer/Icons/Levels.png) [2.2. Section Box - Set Levels](/Boxer.md/#section-box-set-levels)  
-![Section Box - Set Size](/images/Tools/Boxer/Icons/SectionBoxSetSize.png) [2.3. Section Box - Set Size](/Boxer.md/#section-box-set-size)  
-![Section Box - Reset Rotation](/images/Tools/Boxer/Icons/SectionBoxResetRotation.png) [2.4. Section Box - Reset Rotation](/Boxer.md/#section-box-reset-rotation)  
-![Section Box - Rotate to Line](/images/Tools/Boxer/Icons/SectionBoxRotateToLine.png) [2.5. Section Box - Rotate to Line](/Boxer.md/#section-box-rotate-to-line)  
-![Section Box - Align To Line (W)](/images/Tools/Boxer/Icons/SectionBoxAlignToLineW.png) [2.6. Section Box - Align To Line (W)](/Boxer.md/#section-box-align-to-linew)  
-![Section Box - Align To Line (L)](/images/Tools/Boxer/Icons/SectionBoxAlignToLineL.png) [2.7. Section Box - Align To Line (L)](/Boxer.md/#section-box-align-to-linel)  
-![Section Box - Mirror](/images/Tools/Boxer/Icons/SectionBoxMirror.png) [2.8. Section Box - Mirror](/Boxer.md/#section-mirror)  
-![Section Box - Memory](/images/Tools/Boxer/Icons/SectionBoxSaveToMemory.png) [2.9. Section Box - Memory](/Boxer.md/#section-memory)  
-![Section Box - Reset Transformation](/images/Tools/Boxer/Icons/SectionBoxReset.png) [2.10. Section Box - Reset Transformation](/Boxer.md/#section-reset-transformation)  
+**Free**
 
+- [Save and load section boxes as text](#free)
 
-## Section boxer
+## Section Boxer
 
 ### <a id="section-box-by-rectangle"></a> ![Section Box by Rectangle](/images/Tools/Boxer/Icons/SectionBoxByRect.png) 1.1. Section Box by Rectangle
 
-Creates a section box based on the selected rectangle.  
+In a 2D model view, draw a rectangle to crop the corresponding area in 3D. In a 3D view, run the same command and follow the prompts to draw a section box on a model face. Adjust the preview and click **Accept** to apply it.
 
-How to use the tool:  
-
-To use the tool you need to be in a 2d view (plan, rcp or section). Simply select the rectangle.  
+![A section box drawn on a model face in 3D](/images/Tools/Boxer/SectionBoxIn3d.jpg)
 
 <div style="padding-bottom:56.25%; position:relative; display:block; width: 100%">
   <iframe width="100%" height="100%" 
@@ -95,7 +91,7 @@ Creates a new view based on the selected section box face.
 
 How to use the tool:  
 
-To use the tool you need to be in a 3d view.Use the tool and select the face of you want to use.  
+In a 3D view with an active section box, run the command and select the face you want to turn into a 2D view.
 
 <div style="padding-bottom:56.25%; position:relative; display:block; width: 100%">
   <iframe width="100%" height="100%" 
@@ -109,11 +105,7 @@ To use the tool you need to be in a 3d view.Use the tool and select the face of 
 
 ### <a id="2d-view-to-3d"></a> ![2d View to 3d](/images/Tools/Boxer/Icons/Remake2dViewAs3dView.png) 1.4. 2d View to 3d
 
-Recreates a 2d view as new 3d view.  
-
-How to use the tool:  
-
-To use the tool you need to be in a 3d view. Use the tool and we will do the rest.  
+Start from a 2D model view such as a plan or section. Boxer uses its extents to set a section box in your default 3D view.
 
 
 <div style="padding-bottom:56.25%; position:relative; display:block; width: 100%">
@@ -143,6 +135,28 @@ To use the tool you need to be in a 3d view. Use the tool to hide or show the se
   </iframe>
 </div>
 
+### Upgraded BX
+
+Select one or more elements in a 2D or 3D model view and run **Upgraded BX**. Boxer fits a section box around the selection in the current or default 3D view. Linked elements are supported in Revit 2023 and later.
+
+Use the popup to show or hide the box, fit it to a new selection, isolate elements, duplicate the view, or adjust the box's size, rotation, and individual faces. Choose **Upgraded BX – Keep Editing** to open the controls for an existing box.
+
+![Upgraded BX popup above a section-boxed building](/images/Tools/Boxer/UpgradedBX.jpg)
+
+### Edit Section Box With Context
+
+Start in a 3D view with an active section box. Boxer temporarily shows the surrounding model and draws the box as an editable preview. Move a face, set the top or bottom to a level, resize or rotate the box, and click **Accept** to apply the crop. **Cancel** restores the original box.
+
+![Editable section box shown in blue within the surrounding model](/images/Tools/Boxer/SectionBoxTo3d.jpg)
+
+## Scope Boxer
+
+Open **Scopebox Menu** to see a sortable list of scope boxes in the project and its loaded Revit links. Filter by model, check where a box is used, or open the associated views directly from the list.
+
+Use a scope box to size the section box in your active 3D view, or duplicate it into the current model. You can rename and delete boxes in the current model. In Revit 2025 and later, you can also edit their base, top, or height.
+
+![Scopebox Menu listing scope boxes and the views that use them](/images/Tools/Boxer/ScopeboxMenu.jpg)
+
 ## Various
 
 ### <a id="section-box-move-corner-to-point"></a> ![Section Box - Move Corner to Point (in XY)](/images/Tools/Boxer/Icons/SectionBoxAlignToPoint.png) 2.1. Section Box - Move Corner to Point (in XY)
@@ -151,7 +165,7 @@ Moves section box corner to selected point.
 
 How to use the tool:  
 
-To use the tool you need to be in a 3d view with an active section box. We will copy it to your Clipboard.  
+In a 3D view with an active section box, pick a point to move the nearest corner there in plan (XY).
 
 <div style="padding-bottom:56.25%; position:relative; display:block; width: 100%">
   <iframe width="100%" height="100%" 
@@ -179,13 +193,15 @@ To use the tool you need to be in a 3d view with an active section box. Use the 
   </iframe>
 </div>
 
+### Level to Section Box
+
+Select one or more Revit levels before running the command, or run it with nothing selected and tick levels in the sortable, filterable table. Boxer uses the lowest chosen level for the bottom and the highest for the top. In **Settings**, save offsets to extend the box above and below those levels. For a single level, give the box height with at least one nonzero offset.
+
+The command uses the active 3D view. If you start from a 2D view, it opens your default 3D view.
+
 ### <a id="section-box-set-size"></a> ![Section Box - Set Size](/images/Tools/Boxer/Icons/SectionBoxSetSize.png) 2.3. Section Box - Set Size
 
-Sets the size of a section box.  
-
-How to use the tool:  
-
-To use the tool you need to be in a 3d view with an active section box. Use the form to set top and base of your section box.  
+In a 3D view with an active section box, use the form to set its width, length, and height.
 
 <div style="padding-bottom:56.25%; position:relative; display:block; width: 100%">
   <iframe width="100%" height="100%" 
@@ -195,6 +211,10 @@ To use the tool you need to be in a 3d view with an active section box. Use the 
         style="position:absolute; top:0; left: 0" >
   </iframe>
 </div>
+
+### <a id="section-box-rotate"></a> Section Box - Rotate
+
+In a 3D view with an active section box, enter an angle or pick a preset. You can also align the box to Project North or True/Survey North before rotating it.
 
 ### <a id="section-box-reset-rotation"></a> ![Section Box - Reset Rotation](/images/Tools/Boxer/Icons/SectionBoxResetRotation.png) 2.4. Section Box - Reset Rotation
 
@@ -308,17 +328,22 @@ How to use the tool:
 To use the tool you need to be in a 3d view with an active section box. Click and it should be done!  
 
 
-### Problems
+## Free
 
-In case of problems please try to delete and recreate your current section box.  
+Both text commands remain available after the trial.
 
-## Context menu:  
+- **Save Section Box to Text** copies the active section box to your clipboard as text. Paste it into a note or share it with a colleague.
+- **Load Section Box from Text** applies that text to the active 3D view and turns on its section box if needed.
 
-The tool supports context menu in all versions above 2025.  
+## Right-click menu
 
-![Context menu](/images/Tools/Boxer/Boxer_ContextMenu.jpg)  
+In Revit 2025 and later, Boxer adds commands to the right-click menu in 2D and 3D model views. The available commands depend on the active view. You can run **Level to Section Box** from either kind of view.
 
-## Video
+## Troubleshooting
+
+If Revit stops applying the crop correctly, try recreating the section box in the 3D view. For help, email [apps@w7k.pl](mailto:apps@w7k.pl).
+
+## Original Boxer walkthrough
 
 <div>
   <div style="position:relative;padding-top:56.25%;">
@@ -328,7 +353,11 @@ The tool supports context menu in all versions above 2025.
 </div>
 
 ## Versions
-Version 1.0 was published at 2025/4/24. Works on Autodesk Revit 2020 - 2026
+| Version | Release notes |
+| --- | --- |
+| 1.3 | Released on Autodesk Marketplace on November 10, 2026. Added Level to Section Box and the compact ribbon layout. [Release post](/Boxer13/) |
+| 1.2 | Upgraded BX, section-box drawing in 3D, and updated dialogs. [August 19, 2026 post](/Boxer12/) |
+| 1.0 | First release, April 24, 2025. [Original announcement](/Boxer/) |
 
 <br>
 <div class="backToTools">
@@ -339,4 +368,4 @@ Version 1.0 was published at 2025/4/24. Works on Autodesk Revit 2020 - 2026
 </div>
 
 
-{% include disqus.html %} 
+{% include disqus.html %}
