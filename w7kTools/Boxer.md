@@ -17,27 +17,28 @@ Boxer 1.3 supports Autodesk Revit 2020–2027. If you already subscribe to anoth
 
 ## Commands
 
-**Section Boxer**
+![](/images/Tools/Boxer/Icons/SectionBoxer.png) **Section Boxer**
 
 - ![](/images/Tools/Boxer/Icons/SectionBoxByRect.png) [1.1. Section Box by Rectangle](#section-box-by-rectangle)
 - ![](/images/Tools/Boxer/Icons/SectionBoxBy2Points.png) [1.2. Section Box by 2 points - Precise](#section-box-by-2-points-precise)
 - ![](/images/Tools/Boxer/Icons/SectionBoxFaceTo2d.png) [1.3. Section Box's Face to 2d View](#section-boxs-face-to-2d-view)
 - ![](/images/Tools/Boxer/Icons/Remake2dViewAs3dView.png) [1.4. 2d View to 3d](#2d-view-to-3d)
 - ![](/images/Tools/Boxer/Icons/Toggle.png) [1.5. Toggle a Section Box On/Off](#toggle-a-section-box-onoff)
-- [Upgraded BX](#upgraded-bx)
-- [Edit Section Box With Context](#edit-section-box-with-context)
+- ![](/images/Tools/Boxer/Icons/UpgradedBX_32.png) [Upgraded BX](#upgraded-bx)
+- ![](/images/Tools/Boxer/Icons/UpgradedBX_E_32.png) [Upgraded BX – Keep Editing](#upgraded-bx-keep-editing)
+- ![](/images/Tools/Boxer/Icons/SectionBoxEditWithContext_32.png) [Edit Section Box With Context](#edit-section-box-with-context)
 
-**Scope Boxer**
+![](/images/Tools/Boxer/Icons/ScopeBoxer_32.png) **Scope Boxer**
 
-- [Scopebox Menu](#scope-boxer)
+- ![](/images/Tools/Boxer/Icons/ScopeBoxMenu_32.png) [Scopebox Menu](#scopebox-menu)
 
-**Various**
+![](/images/Tools/Boxer/Icons/Various.png) **Various**
 
 - ![](/images/Tools/Boxer/Icons/SectionBoxAlignToPoint.png) [2.1. Section Box - Move Corner to Point (in XY)](#section-box-move-corner-to-point)
 - ![](/images/Tools/Boxer/Icons/Levels.png) [2.2. Section Box - Set Levels](#section-box-set-levels)
-- [Level to Section Box](#level-to-section-box)
+- ![](/images/Tools/Boxer/Icons/Levels.png) [Level to Section Box](#level-to-section-box)
 - ![](/images/Tools/Boxer/Icons/SectionBoxSetSize.png) [2.3. Section Box - Set Size](#section-box-set-size)
-- [Section Box - Rotate](#section-box-rotate)
+- ![](/images/Tools/Boxer/Icons/SectionBoxRotation_32.png) [Section Box - Rotate](#section-box-rotate)
 - ![](/images/Tools/Boxer/Icons/SectionBoxResetRotation.png) [2.4. Section Box - Reset Rotation](#section-box-reset-rotation)
 - ![](/images/Tools/Boxer/Icons/SectionBoxRotateToLine.png) [2.5. Section Box - Rotate to Line](#section-box-rotate-to-line)
 - ![](/images/Tools/Boxer/Icons/SectionBoxAlignToLineW.png) [2.6. Section Box - Align To Line (W)](#section-box-align-to-linew)
@@ -46,11 +47,13 @@ Boxer 1.3 supports Autodesk Revit 2020–2027. If you already subscribe to anoth
 - ![](/images/Tools/Boxer/Icons/SectionBoxSaveToMemory.png) [2.9. Section Box - Memory](#section-memory)
 - ![](/images/Tools/Boxer/Icons/SectionBoxReset.png) [2.10. Section Box - Reset Transformation](#section-reset-transformation)
 
-**Free**
+![](/images/Tools/Boxer/Icons/BoxerFree.png) **Free**
 
-- [Save and load section boxes as text](#free)
+- ![](/images/Tools/Boxer/Icons/SectionBoxSaveToText.png) [Save Section Box to Text](#save-section-box-to-text)
+- ![](/images/Tools/Boxer/Icons/SectionBoxLoadFromText.png) [Load Section Box from Text](#load-section-box-from-text)
 
-## Section Boxer
+## ![](/images/Tools/Boxer/Icons/SectionBoxer.png) Section Boxer
+{: #section-boxer}
 
 ### <a id="section-box-by-rectangle"></a> ![Section Box by Rectangle](/images/Tools/Boxer/Icons/SectionBoxByRect.png) 1.1. Section Box by Rectangle
 
@@ -135,21 +138,32 @@ To use the tool you need to be in a 3d view. Use the tool to hide or show the se
   </iframe>
 </div>
 
-### Upgraded BX
+### ![](/images/Tools/Boxer/Icons/UpgradedBX_32.png) Upgraded BX
+{: #upgraded-bx}
 
 Select one or more elements in a 2D or 3D model view and run **Upgraded BX**. Boxer fits a section box around the selection in the current or default 3D view. Linked elements are supported in Revit 2023 and later.
 
-Use the popup to show or hide the box, fit it to a new selection, isolate elements, duplicate the view, or adjust the box's size, rotation, and individual faces. Choose **Upgraded BX – Keep Editing** to open the controls for an existing box.
+Use the popup to show or hide the box, fit it to a new selection, isolate elements, duplicate the view, or adjust the box's size, rotation, and individual faces.
 
 ![Upgraded BX popup above a section-boxed building](/images/Tools/Boxer/UpgradedBX.jpg)
 
-### Edit Section Box With Context
+### ![](/images/Tools/Boxer/Icons/UpgradedBX_E_32.png) Upgraded BX – Keep Editing
+{: #upgraded-bx-keep-editing}
+
+Run this command in a 3D view with an active section box to reopen the Upgraded BX controls for that box.
+
+### ![](/images/Tools/Boxer/Icons/SectionBoxEditWithContext_32.png) Edit Section Box With Context
+{: #edit-section-box-with-context}
 
 Start in a 3D view with an active section box. Boxer temporarily shows the surrounding model and draws the box as an editable preview. Move a face, set the top or bottom to a level, resize or rotate the box, and click **Accept** to apply the crop. **Cancel** restores the original box.
 
 ![Editable section box shown in blue within the surrounding model](/images/Tools/Boxer/SectionBoxTo3d.jpg)
 
-## Scope Boxer
+## ![](/images/Tools/Boxer/Icons/ScopeBoxer_32.png) Scope Boxer
+{: #scope-boxer}
+
+### ![](/images/Tools/Boxer/Icons/ScopeBoxMenu_32.png) Scopebox Menu
+{: #scopebox-menu}
 
 Open **Scopebox Menu** to see a sortable list of scope boxes in the project and its loaded Revit links. Filter by model, check where a box is used, or open the associated views directly from the list.
 
@@ -157,7 +171,8 @@ Use a scope box to size the section box in your active 3D view, or duplicate it 
 
 ![Scopebox Menu listing scope boxes and the views that use them](/images/Tools/Boxer/ScopeboxMenu.jpg)
 
-## Various
+## ![](/images/Tools/Boxer/Icons/Various.png) Various
+{: #various}
 
 ### <a id="section-box-move-corner-to-point"></a> ![Section Box - Move Corner to Point (in XY)](/images/Tools/Boxer/Icons/SectionBoxAlignToPoint.png) 2.1. Section Box - Move Corner to Point (in XY)
 
@@ -193,7 +208,8 @@ To use the tool you need to be in a 3d view with an active section box. Use the 
   </iframe>
 </div>
 
-### Level to Section Box
+### ![](/images/Tools/Boxer/Icons/Levels.png) Level to Section Box
+{: #level-to-section-box}
 
 Select one or more Revit levels before running the command, or run it with nothing selected and tick levels in the sortable, filterable table. Boxer uses the lowest chosen level for the bottom and the highest for the top. In **Settings**, save offsets to extend the box above and below those levels. For a single level, give the box height with at least one nonzero offset.
 
@@ -212,7 +228,8 @@ In a 3D view with an active section box, use the form to set its width, length, 
   </iframe>
 </div>
 
-### <a id="section-box-rotate"></a> Section Box - Rotate
+### ![](/images/Tools/Boxer/Icons/SectionBoxRotation_32.png) Section Box - Rotate
+{: #section-box-rotate}
 
 In a 3D view with an active section box, enter an angle or pick a preset. You can also align the box to Project North or True/Survey North before rotating it.
 
@@ -328,12 +345,20 @@ How to use the tool:
 To use the tool you need to be in a 3d view with an active section box. Click and it should be done!  
 
 
-## Free
+## ![](/images/Tools/Boxer/Icons/BoxerFree.png) Free
+{: #free}
 
 Both text commands remain available after the trial.
 
-- **Save Section Box to Text** copies the active section box to your clipboard as text. Paste it into a note or share it with a colleague.
-- **Load Section Box from Text** applies that text to the active 3D view and turns on its section box if needed.
+### ![](/images/Tools/Boxer/Icons/SectionBoxSaveToText.png) Save Section Box to Text
+{: #save-section-box-to-text}
+
+Copy the active section box to your clipboard as text. Paste it into a note or share it with a colleague.
+
+### ![](/images/Tools/Boxer/Icons/SectionBoxLoadFromText.png) Load Section Box from Text
+{: #load-section-box-from-text}
+
+Apply the pasted section-box text to the active 3D view. Boxer turns on its section box if needed.
 
 ## Right-click menu
 
@@ -353,11 +378,22 @@ If Revit stops applying the crop correctly, try recreating the section box in th
 </div>
 
 ## Versions
-| Version | Release notes |
-| --- | --- |
-| 1.3 | Released on Autodesk Marketplace on November 10, 2026. Added Level to Section Box and the compact ribbon layout. [Release post](/Boxer13/) |
-| 1.2 | Upgraded BX, section-box drawing in 3D, and updated dialogs. [August 19, 2026 post](/Boxer12/) |
-| 1.0 | First release, April 24, 2025. [Original announcement](/Boxer/) |
+
+### Version 1.3
+
+Released on Autodesk Marketplace on November 10, 2026. Added Level to Section Box and the compact ribbon layout. [Release post](/Boxer13/)
+
+### Version 1.2
+
+Added Upgraded BX, section-box drawing in 3D, and updated dialogs. [August 19, 2026 announcement](/Boxer12/)
+
+### Version 1.1
+
+Added the free commands for sharing section boxes as text. [July 7, 2025 announcement](/BoxerNew/)
+
+### Version 1.0
+
+First release, April 24, 2025. [Original announcement](/Boxer/)
 
 <br>
 <div class="backToTools">
