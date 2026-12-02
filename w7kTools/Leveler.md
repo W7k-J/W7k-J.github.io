@@ -6,46 +6,47 @@ permalink: /tools/leveler/
 
 ![MainTab](/images/Tools/Leveler/LevelerTab.png)
 
-The purpose of this tool is to allow you to change reference levels without changing element's location / elevation. The tool is going to do it automatically. It will set correct offsets for you. 
+Leveler is a Revit add-in for managing level assignments, elevations and grid names. When you change the reference level of a supported element, Leveler recalculates its offset so it stays at the same elevation. Use the geometry tools when you want to move the element itself.
 
-No longer, you will have to manually calculate them. Simply choose new level (or use other provided option) and it will be done. Moreover, because the tool changes the offsets and levels at the same time your Revit model will not explode in the process. 
+[Get Leveler on Autodesk Marketplace](https://marketplace.autodesk.com/apps/184e2969-cc5d-4e4c-a243-85b07ef224b1)
 
-## Who should use this tool?
+## What you can do with Leveler
 
-This tool was created with Revit Modellers in mind. It easily saves them countless hours each year. 
+- **Reassign levels.** Choose a level for the whole selection, find the nearest level to each element, or step up or down from its current reference. Use **Various**, **Various Top** or **Various Base** to pick categories beyond the dedicated buttons.
+- **Review what changed.** The reassignment report shows each element's level, offset and elevation before and after the run. It explains skipped elements and lets you select or isolate a row in Revit or export the table.
+- **Move, align and drop elements.** Under **Edit Geometry**, move whole elements or adjust just their tops or bases. Align to a reference such as another element or a picked face. **Gravity Down** lowers supported elements onto geometry below, with an optional gap. It uses geometry visible in a 3D view.
+- **Prepare a level for removal.** Use **De-Level** to reassign supported references while preserving element positions. Review any remaining references and the views associated with the level before deleting it. **Detach Selected Elements** clears top or base attachments that can block level edits.
+- **Edit levels and grids in batches.** Move several levels in one operation, rename levels and grids, or add prefixes and suffixes. When shifting level names, choose which number to change and keep its leading zeros. For example, `L00_02B` can become `L01_02B` or `L00_03B`. The rename report lists any names Revit rejected and gives the reason.
+- **Change wall location lines.** Use [Wall Swap](/tools/wallswap/) to switch the location line of selected walls while keeping them in place.
 
-I came out with the idea of this tool when I had to change manually references of almost all elements in the projects. This tiny tool would save us at least 2 weeks of work.  
+## Level and grid documentation
 
-[Link to the Autodesk App Store](https://apps.autodesk.com/RVT/en/Detail/Index?id=7992073470185484796&appLang=en&os=Win64)
+The guides below cover the level and grid tools introduced in version 1.1.
 
-## Leveler Version 1.1
-
-Please find below the list of some new features. You can click on them to go to the documentation.  
-
-### ![Level Names](/images/Tools/Leveler/Icons/Lev_Main.png) [1. Level Names](/Leveler11.md/#level-names)  
+### ![Level Names](/images/Tools/Leveler/Icons/Lev_Main.png) [1. Level Names](/tools/leveler11/#level-names)  
   
-![Rename Levels  with Menu](/images/Tools/Leveler/Icons/Lev_RenameMenu.png) [1.1. Rename Levels with Menu](/Leveler11.md/#rename-levels-with-menu)  
-![Find and Replace in Levels Names](/images/Tools/Leveler/Icons/Lev_FandR.png) [1.2. Find and Replace in Levels Names](/Leveler11.md/#find-and-replace-in-levels-names)  
-![Rename Levels Up](/images/Tools/Leveler/Icons/Lev_Plus.png) [1.3. Rename Levels Up](/Leveler11.md/#rename-levels-up)  
-![Rename Levels Down](/images/Tools/Leveler/Icons/Lev_Minus.png) [1.4. Rename Levels Down](/Leveler11.md/#rename-levels-down)  
-![Add Prefix or Suffix to Levels](/images/Tools/Leveler/Icons/Lev_NamePrefixSuffix.png) [1.5. Add Prefix or Suffix to Levels](/Leveler11.md/#add-prefix-or-suffix-to-levels)  
+![Rename Levels  with Menu](/images/Tools/Leveler/Icons/Lev_RenameMenu.png) [1.1. Rename Levels with Menu](/tools/leveler11/#rename-levels-with-menu)  
+![Find and Replace in Levels Names](/images/Tools/Leveler/Icons/Lev_FandR.png) [1.2. Find and Replace in Levels Names](/tools/leveler11/#find-and-replace-in-levels-names)  
+![Rename Levels Up](/images/Tools/Leveler/Icons/Lev_Plus.png) [1.3. Rename Levels Up](/tools/leveler11/#rename-levels-up)  
+![Rename Levels Down](/images/Tools/Leveler/Icons/Lev_Minus.png) [1.4. Rename Levels Down](/tools/leveler11/#rename-levels-down)  
+![Add Prefix or Suffix to Levels](/images/Tools/Leveler/Icons/Lev_NamePrefixSuffix.png) [1.5. Add Prefix or Suffix to Levels](/tools/leveler11/#add-prefix-or-suffix-to-levels)  
   
-### ![Edit Levels](/images/Tools/Leveler/Icons/Lev_Menu.png) [2. Edit Levels](/Leveler11.md/#edit-levels)  
+### ![Edit Levels](/images/Tools/Leveler/Icons/Lev_Menu.png) [2. Edit Levels](/tools/leveler11/#edit-levels)  
   
-![Rename Grids with Menu](/images/Tools/Leveler/Icons/Lev_MoveAll.png) [2.1. Rename Grids with Menu](/Leveler11.md/#rename-grids-with-menu)  
+![Move Multiple Levels](/images/Tools/Leveler/Icons/Lev_MoveAll.png) [2.1. Move Multiple Levels](/tools/leveler11/#move-multiple-levels-at-the-same-time)  
 
-### ![Grid Names](/images/Tools/Grider/Icons/Grid_Main.png) [3. Grid Names](/Leveler11.md/#grid-names)  
+### ![Grid Names](/images/Tools/Grider/Icons/Grid_Main.png) [3. Grid Names](/tools/leveler11/#grid-names)  
   
-![Rename Grids with Menu](/images/Tools/Grider/Icons/Grid_RenameMenu.png) [1.1. Rename Grids with Menu](/Leveler11.md/#rename-grids-with-menu)  
-![Rename Grids Up](/images/Tools/Grider/Icons/Grid_RenamePlus.png) [1.2. Rename Grids Up](/Leveler11.md/#rename-grids-up)  
-![Rename Grids Down](/images/Tools/Grider/Icons/Grid_RenameMinus.png) [1.3. Rename Grids Down](/Leveler11.md/#rename-grids-down)  
-![Add Prefix or Suffix to Grids](/images/Tools/Grider/Icons/Grid_RenamePrefixSuffix.png) [1.4. Add Prefix or Suffix to Grids](/Leveler11.md/#add-prefix-or-suffix-to-grids)  
+![Rename Grids with Menu](/images/Tools/Grider/Icons/Grid_RenameMenu.png) [1.1. Rename Grids with Menu](/tools/leveler11/#rename-grids-with-menu)  
+![Rename Grids Up](/images/Tools/Grider/Icons/Grid_RenamePlus.png) [1.2. Rename Grids Up](/tools/leveler11/#rename-grids-up)  
+![Rename Grids Down](/images/Tools/Grider/Icons/Grid_RenameMinus.png) [1.3. Rename Grids Down](/tools/leveler11/#rename-grids-down)  
+![Add Prefix or Suffix to Grids](/images/Tools/Grider/Icons/Grid_RenamePrefixSuffix.png) [1.4. Add Prefix or Suffix to Grids](/tools/leveler11/#add-prefix-or-suffix-to-grids)  
 
 ## Buttons by Options
 
 ![LevelerExtendedOptions](/images/Tools/Leveler/LevelerExtendedOptions.png)
 
-Each of the buttons has 6 different option you might use.   
+The screenshots show an earlier ribbon layout. The six reassignment options are described below. 
 
 ### Default  
 
@@ -184,7 +185,7 @@ if you have a floor on level 1, it will change its reference to level 2 and its 
 ![CWindowsLToOB](/images/Tools/Leveler/CWindowsLToOB.png)
 ![CDoorsLToOB](/images/Tools/Leveler/CDoorsLToOB.png)
 
-The tool will automatically change the reference level to one above currently selected. 
+The tool changes each element's reference to the level immediately below its current reference.
 The levels will be calculated separately for all selected elements.
 
 <i>For example:  
@@ -244,7 +245,7 @@ Works on standard system ceilings.
 
 Works on building pads. This function is included only in versions up to 2023.  
 
-### Experimental! Various With One Reference  
+### Various With One Reference  
 
 ![VariousLToSL](/images/Tools/Leveler/VariousLToSL.png)
 ![VariousLToCL](/images/Tools/Leveler/VariousLToCL.png)
@@ -253,21 +254,7 @@ Works on building pads. This function is included only in versions up to 2023.
 ![VariousLToOA](/images/Tools/Leveler/VariousLToOA.png)
 ![VariousLToOB](/images/Tools/Leveler/VariousLToOB.png)
 
-It is an experimental option.
-In theory it should works on many categories but right now it is limited to:
-
-Structural Fundations
-Reavels  
-Wall Sweeps
-Furiture
-Parkings
-Mechanical Equipement
-Ligting fixtrures
-Plumbing fixtures
-Generic models
-
-
-Please inform us if you see any problems or would like us to include another category of objects to it. Adding more categories is on our ToDo list. 
+Use **Various** to choose categories for elements with a single reference level. Support depends on the family and on whether Revit allows its level and offset to be edited. Check the report for the reason if an element is skipped.
 
 ## Levels - Objects With Two References
 
@@ -315,7 +302,7 @@ Works on system walls and curtain walls.
 
 Works on architectural and structural columns. 
 
-### Experimental! Various With Two References
+### Various With Two References
 
 #### Bottom
 ![VariousLToSLB](/images/Tools/Leveler/VariousLToSLB.png)
@@ -333,22 +320,13 @@ Works on architectural and structural columns.
 ![VariousLToOAT](/images/Tools/Leveler/VariousLToOAT.png)
 ![VariousLToOBT](/images/Tools/Leveler/VariousLToOBT.png)
 
-It is an experimental option.
-Works on many categories and because of that it is really hard to include all scenarious. Should be fine, but please inform us if you see any problems or would like us to include another category of objects.
-
-Works on:  
-Generic Families  
-Shafts  
-Straight Wall Openings   
-Stairs  
-Ramps  
-etc.  
+Use **Various Top** or **Various Base** to change the corresponding reference for supported elements with two reference levels. Available categories depend on the command and model. See the report for any elements that could not be changed.
 
 ### Things to keep in mind:  
 <strong>2 level based families</strong> - Top Level can't be set to "Unconnected". It is default Revit limitation so we can't do anything about it. I didn't know about it too.  
   
 <strong>Ramps</strong> - Ramps are broken in Revit - For more info visit:  
-<a href="https://w7k.pl//knowledge/revit/ramps/">Revit Ramps</a>  
+<a href="/knowledge/revit/ramps/">Revit Ramps</a>  
 In short : Please don't select "Unconnected" and do not use the tool on ramps where level is set to "None".   
 
 ## Levels - Other Objects  
@@ -412,8 +390,18 @@ Did you know that Revit API allows you to change the level of curtain panel wind
   </div>
 </div>
 
-## Versions
-Version 1.0 was published at 2023-10-18. Works on Autodesk Revit 2020 - 2024
+## Version history
+
+| Version | Changes |
+| --- | --- |
+| 1.5 | Small ribbon icons, a setting for larger buttons in dropdown menus, and fixes for tool windows in Revit 2025. Restart Revit after changing the button size. |
+| 1.4 | Revit 2027 support, a rebuilt reassignment engine and reports, floating tool windows with cancellable progress, Edit Geometry, De-Level and Detach Selected Elements. |
+| [1.3](/leveler13/) | Added Revit 2026 support. Released November 10, 2026. |
+| 1.2 | Added Revit 2025 support. |
+| [1.1](/tools/leveler11/) | Added tools for renaming levels and grids and moving multiple levels together. |
+| 1.0 | First public version. |
+
+See the [Autodesk help page](https://apps.autodesk.com/RVT/en/Detail/HelpDoc?appId=7992073470185484796&appLang=en&os=Win64) for release details and [Autodesk Marketplace](https://marketplace.autodesk.com/apps/184e2969-cc5d-4e4c-a243-85b07ef224b1) for installer compatibility.
 
 <br>
 <div class="backToTools">
